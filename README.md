@@ -12,10 +12,7 @@
 ---
 
 ##  Profile
-Cybersecurity guys with a tendency to distrust everything—including systems, inputs, and sometimes documentation.  
-Focused on vulnerability discovery, web application security, Soc and offensive methodologies that expose how things *actually* break (not how they are supposed to work).
-
-I spend a significant amount of time asking: *“what happens if this assumption is wrong?”* — and then proving that it often is.
+I professionally overthink computers.
 
 - **Working Areas:** Web Security, Vulnerability Research, Penetration Testing  
 - **Special Interests:** Reconnaissance, Attack Surface Enumeration, Exploit Development  
