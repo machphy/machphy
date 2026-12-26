@@ -2,6 +2,11 @@
 **Cybersecurity Researcher | SOC | Vulnerability Analysis | Offensive Security**
 
 <p align="center">
+  <a href="https://packet-farm-portfolio.vercel.app"><img src="https://img.shields.io/badge/🌾_Portfolio-packet--farm--portfolio.vercel.app-000?style=for-the-badge&logo=vercel" alt="Portfolio"></a>
+</p>
+
+<p align="center">
+  <a href="https://packet-farm-portfolio.vercel.app"><b>Portfolio</b></a> •
   <a href="https://github.com/machphy">GitHub</a> •
   <a href="https://www.linkedin.com/in/rajeev-sharma-b0b10324b/">LinkedIn</a> •
   <a href="mailto:rajeevsharmamachphy@gmail.com">Email</a> •
