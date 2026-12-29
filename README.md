@@ -30,8 +30,7 @@ I professionally overthink computers.
 ## 🚀 Featured projects
 | Project | What it does |
 |---|---|
-| 🌾 [**Packet Farm**](https://packet-farm-portfolio.vercel.app) | My portfolio: a 3D farming-sim world wired like a network, built with Next.js + Three.js |
-| 🧱 [**mad-proxy**](https://github.com/machphy/mad-proxy) | Policy-driven HTTP/HTTPS interception proxy, plus the CVE I found and fixed in it |
+|  [**mad-proxy**](https://github.com/machphy/mad-proxy) | Policy-driven HTTP/HTTPS interception proxy, plus the CVE I found and fixed in it |
 | 📡 [**RCIMAT**](https://github.com/machphy/Real-Time-Cyber-Incident-Monitoring-and-Analysis-Tool) | Real-time cyber incident monitoring: collects incidents, classifies them with ML, live dashboard |
 | 🕵️ [**C2 Infrastructure Detection**](https://github.com/machphy/C2-Infrastructure-Security) | Spots command-and-control beaconing from network metadata alone, no decryption |
 | 🚫 [**malicious-domains**](https://github.com/machphy/malicious-domains) | 19+ public threat feeds merged into one de-duplicated blocklist for SOC use |
