@@ -51,8 +51,3 @@ I professionally overthink computers.
 - 📜 First-author peer-reviewed paper, **CIST 2025**
 - 🪟 **Microsoft Learn Student Ambassador** (Alpha), 2024–25
 - 🎪 Event manager, **Parampara Fest 2024**: 20+ technical events, hackathons and bug-bounty contests
-- 🤝 Responsible disclosure, because chaos is fun but legality is useful
-
----
-
-<p align="center"><i>Always learning, always logging. 📊</i></p>
